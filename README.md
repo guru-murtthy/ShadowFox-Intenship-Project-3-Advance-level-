@@ -60,7 +60,12 @@ com.mentor.fitnesstracker/
 *   JDK 17
 *   Android SDK 26 (Android 8.0) or higher (Physical device recommended for hardware sensor testing)
 
-### Installation
+### 📲 Direct APK Installation (Quickest)
+1. Download the [fitness-tracker.apk](https://github.com/guru-murtthy/ShadowFox-Intenship-Project-3-Advance-level-/raw/main/fitness-tracker.apk) directly from this repository.
+2. Transfer it to your Android device (or download it directly on your device).
+3. Open the downloaded `.apk` file and tap **Install** (enable "Install from Unknown Sources" if prompted).
+
+### 🛠️ Building From Source
 1.  **Clone the Repository**:
     ```bash
     git clone https://github.com/guru-murtthy/ShadowFox-Intenship-Project-3-Advance-level-.git
