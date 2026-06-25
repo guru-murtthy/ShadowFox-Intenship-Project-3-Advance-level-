@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Brand / Primary Accent (Vibrant Teal) -->
+    <color name="primary">#00E5FF</color>
+    <color name="primary_dim">#00B8D4</color>
+    <color name="on_primary">#0D0D0D</color>
+
+    <!-- Secondary (Electric Purple) -->
+    <color name="secondary">#8C26FF</color>
+    <color name="on_secondary">#FFFFFF</color>
+
+    <!-- Dark Mode Surfaces -->
+    <color name="background">#0C0F12</color>
+    <color name="on_background">#F5F6F8</color>
+    
+    <color name="surface">#181E24</color>
+    <color name="on_surface">#ECEFF1</color>
+    <color name="surface_variant">#242D36</color>
+    <color name="on_surface_variant">#B0BEC5</color>
+
+    <!-- UI State Colors -->
+    <color name="error">#FF5252</color>
+    <color name="success">#00E676</color>
+    <color name="warning">#FFD600</color>
+
+    <!-- Divider and Borders -->
+    <color name="outline">#37474F</color>
+</resources>

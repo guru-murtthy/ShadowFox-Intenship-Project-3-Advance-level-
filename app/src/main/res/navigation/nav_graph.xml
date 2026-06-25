@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.mentor.fitnesstracker.ui.dashboard.DashboardFragment"
+        android:label="@string/title_dashboard">
+        <action
+            android:id="@+id/action_dashboardFragment_to_chartFragment"
+            app:destination="@id/chartFragment"
+            app:enterAnim="@android:anim/fade_in"
+            app:exitAnim="@android:anim/fade_out"
+            app:popEnterAnim="@android:anim/fade_in"
+            app:popExitAnim="@android:anim/fade_out" />
+        <action
+            android:id="@+id/action_dashboardFragment_to_settingsFragment"
+            app:destination="@id/settingsFragment"
+            app:enterAnim="@android:anim/fade_in"
+            app:exitAnim="@android:anim/fade_out"
+            app:popEnterAnim="@android:anim/fade_in"
+            app:popExitAnim="@android:anim/fade_out" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/chartFragment"
+        android:name="com.mentor.fitnesstracker.ui.chart.ChartFragment"
+        android:label="@string/title_charts" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.mentor.fitnesstracker.ui.settings.SettingsFragment"
+        android:label="@string/title_settings" />
+</navigation>

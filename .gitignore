@@ -1,0 +1,30 @@
+# Built artifacts
+*.apk
+*.ap_
+*.dex
+*.class
+*.aar
+
+# Gradle files
+.gradle/
+build/
+app/build/
+gradlew.bat
+
+# Local configuration files (contains local paths, SDK, keys, etc.)
+local.properties
+
+# Log files
+*.log
+
+# Android Studio local files
+.idea/
+*.iml
+.navigation/
+captures/
+.cxx/
+.externalNativeBuild/
+
+# OS Files
+.DS_Store
+Thumbs.db
